@@ -111,6 +111,7 @@ Claude Skills 是可自訂的工作流程，可教導 Claude 如何根據您的�
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - 生成創意網域名稱構想，並檢查多個頂級網域（包括 .com、.io、.dev 和 .ai 擴充名）的可用性。
 - [Internal Comms](./internal-comms/) - 協助撰寫內部溝通，包括 3P 更新、公司通訊、FAQ、狀態報告和專案更新，使用公司特定格式。
 - [Lead Research Assistant](./lead-research-assistant/) - 透過分析您的產品、搜尋目標公司並提供可行的外展策略來識別和評估高品質潛在客戶。
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ### 溝通與寫作
 
